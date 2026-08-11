@@ -1,0 +1,136 @@
+2026-06-29 10:18:32,240 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:18:43,236 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:19:04,778 [WARNING] python-dotenv could not parse statement starting at line 5
+2026-06-29 10:19:04,803 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:19:04,863 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:19:05,131 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:19:05,136 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:19:05,173 [WARNING] python-dotenv could not parse statement starting at line 5
+2026-06-29 10:19:41,136 [WARNING] python-dotenv could not parse statement starting at line 5
+2026-06-29 10:19:41,165 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:19:41,220 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:19:41,441 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:19:41,445 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:19:41,478 [WARNING] python-dotenv could not parse statement starting at line 5
+2026-06-29 10:29:03,296 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:29:33,586 [WARNING] python-dotenv could not parse statement starting at line 5
+2026-06-29 10:29:33,616 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:29:33,620 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:30:05,175 [WARNING] python-dotenv could not parse statement starting at line 5
+2026-06-29 10:30:05,204 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:30:05,262 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:30:05,587 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:30:05,594 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:30:05,638 [WARNING] python-dotenv could not parse statement starting at line 5
+2026-06-29 10:32:08,080 [WARNING] python-dotenv could not parse statement starting at line 5
+2026-06-29 10:32:08,143 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:32:08,145 [ERROR] SQL Connection Exception: could not translate host name "db.hvizigtahikashnonqyn.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:51:35,482 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:52:31,891 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:53:16,647 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 10:53:16,672 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:55:22,714 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 10:55:22,792 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:55:22,795 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:56:32,491 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 10:56:32,506 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:56:32,565 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:56:32,848 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:56:32,850 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 10:56:32,878 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:03:16,124 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:03:16,240 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.co" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:36:24,951 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:36:52,121 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:37:36,521 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:37:50,101 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:37:51,981 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:37:53,136 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:37:54,833 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:37:55,518 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:37:57,157 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:41:03,667 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:41:03,737 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:41:06,511 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:41:06,518 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:41:06,520 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:41:57,919 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:41:57,951 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:41:58,011 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:41:58,224 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:41:58,230 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:41:58,382 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:42:38,367 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:42:38,387 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:42:38,440 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:42:38,782 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:42:38,787 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:42:38,829 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:43:20,569 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:43:20,591 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:43:20,593 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:47:29,834 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:47:29,859 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:47:29,864 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:47:31,423 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:47:31,429 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:47:31,430 [ERROR] SQL Connection Exception: could not translate host name "aws-0-eu-west-1.pooler.supabase.comm" to address: nodename nor servname provided, or not known
+
+2026-06-29 11:54:11,869 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:56:44,983 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:57:26,049 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:57:33,380 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:57:33,412 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:57:35,352 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:57:35,374 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:57:40,055 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:57:40,082 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:57:43,153 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:57:43,180 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:57:47,854 [INFO] Backup manual .env parser successfully initialized environment.
+2026-06-29 11:57:49,536 [INFO] Backup manual .env parser successfully initialized environment.

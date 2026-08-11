@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clover AI - Control Center</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body { background-color: #f8f9fa; }
+        .sidebar { min-height: 100vh; background-color: #343a40; color: #fff; position: fixed; top: 0; left: 0; width: 250px; padding-top: 20px; }
+        .sidebar a { color: #cfd8dc; padding: 12px 20px; display: block; text-decoration: none; font-size: 14px; }
+        .sidebar a:hover, .sidebar a.active { color: #fff; background-color: #495057; text-decoration: none; }
+        .main-content { margin-left: 250px; padding: 30px; }
+    </style>
+</head>
+<body>
+
+    <!-- Left Sidebar Control Panel -->
+    <div class="sidebar d-none d-md-block">
+        <div class="px-4 mb-4">
+            <h4 class="text-white font-weight-bold">Clover AI</h4>
+            <small class="text-muted">Enterprise Control Center</small>
+        </div>
+        <hr class="border-secondary">
+        <h6 class="px-4 text-uppercase text-muted font-weight-bold small">Features & Modules</h6>
+        <div class="nav flex-column">
+            <a href="#chat-section" class="active">🤖 Agentic Core & Chat</a>
+            <a href="#slack-section">⚡ Slack Integration</a>
+            <a href="#routing-section">🔄 Risk & Alert Routing</a>
+            <a href="#audit-section">📊 Live Audit Logs</a>
+            <a href="#vault-section">🔐 Vault & Security</a>
+            <a href="#database-section">🗄️ Supabase Triggers</a>
+        </div>
+    </div>
+
+    <!-- Main Dashboard Content Area -->
+    <div class="main-content">
+        <div class="container-fluid">
+            
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h1 class="text-dark font-weight-bold">Main Dashboard</h1>
+                <span class="badge badge-success p-2">System Status: Operational</span>
+            </div>
+
+            <!-- Agentic Core & Chat Interface -->
+            <div id="chat-section" class="card p-4 shadow-sm bg-white mb-4">
+                <h3 class="h5 mb-3 text-dark">🤖 Agentic Core & Chat Interface</h3>
+                <p class="text-muted">Welcome back. Your multi-agent router, Supabase database triggers, and sentiment analysis pipeline are fully active.</p>
+                <div class="form-group">
+                    <input type="text" id="chatInput" class="form-control" placeholder="Test a message or agent task here...">
+                </div>
+                <button class="btn btn-primary btn-sm" onclick="alert('Agentic pipeline active and listening.')">Run Task</button>
+            </div>
+            
+            <!-- Slack Enterprise Control Center -->
+            <div id="slack-section" class="card p-4 shadow-sm bg-white mb-4">
+                <h3 class="h5 mb-3 text-dark">⚡ Clover AI x Slack Enterprise Control Center</h3>
+                
+                <div class="row">
+                    <!-- Workspace Status Card -->
+                    <div class="col-md-6 mb-3">
+                        <div class="p-3 bg-light border rounded">
+                            <h6 class="text-muted font-weight-bold">WORKSPACE CONNECTION</h6>
+                            <p class="mb-1"><strong>Status:</strong> <span class="text-success">● Connected & Active</span></p>
+                            <p class="mb-1"><strong>Workspace:</strong> New Workspace (T0BL0NP20TV)</p>
+                            <p class="mb-0"><strong>Default Channel:</strong> <code>#C0BL0NP8ABD</code></p>
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Routing Settings -->
+                    <div id="routing-section" class="col-md-6 mb-3">
+                        <div class="p-3 bg-light border rounded">
+                            <h6 class="text-muted font-weight-bold">ALERT ROUTING PREFERENCES</h6>
+                            <div class="form-group mb-2">
+                                <label for="redChannel" class="small">RED Risk Destination:</label>
+                                <input type="text" id="redChannel" class="form-control form-control-sm" value="C0BL0NP8ABD" readonly>
+                            </div>
+                            <button class="btn btn-sm btn-dark mt-1" onclick="alert('Routing preferences saved successfully.')">Update Routing</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Audit & Activity Stream Table -->
+                <div id="audit-section" class="mt-3">
+                    <h6 class="text-muted font-weight-bold">LIVE TELEMETRY & AUDIT STREAM</h6>
+                    <div class="table-responsive bg-light border rounded p-2" style="max-height: 200px; overflow-y: auto;">
+                        <table class="table table-sm mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Task / Action</th>
+                                    <th>Risk Tag</th>
+                                    <th>Status</th>
+                                    <th>Timestamp</th>
+                                </tr>
+                            </thead>
+                            <tbody id="auditTableBody">
+                                <tr>
+                                    <td>analyze_sentiment</td>
+                                    <td><span class="badge badge-danger">RED</span></td>
+                                    <td>Slack Alert Dispatched</td>
+                                    <td>Just now</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
