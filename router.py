@@ -206,7 +206,7 @@ class AgenticRouter:
             db.log_event(task=task_name, status="STARTED", risk_level="GREEN")
             metrics = payload.get("metrics", "Standard Deal Stage: Evaluation, Age: 15 days")
             prediction_result = self.predict_deal_win_rate(metrics)
-            
+        
             tag = "GREEN"
             if "low" in prediction_result.lower() or "risk" in prediction_result.lower():
                 tag = "YELLOW"
